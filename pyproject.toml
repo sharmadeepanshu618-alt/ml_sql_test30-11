@@ -1,0 +1,17 @@
+[project]
+name = "ml-sql-test30-11"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "deepanshu", email = "sharmadeepanshu618@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+ml-sql-test30-11 = "ml_sql_test30_11:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
